@@ -6,7 +6,7 @@
   <br/>
 
   <!-- Dynamic Typing SVG Banner -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00F2FE&center=true&vCenter=true&width=760&lines=Founder+%26+Chief+Architect+at+Merai+Technologies+(usemerai.com);Software+Developer+at+Tata+Nexarc;Distributed+Systems+%7C+Java+21+%7C+Spring+Boot+3;Merai+Product+Suite+%7C+Career%2C+Pharmacy%2C+Shaadi%2C+Connect;Andhra+Pradesh%2C+India+%F0%9F%87%AE%F0%9F%87%B3" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=00F2FE&center=true&vCenter=true&width=900&lines=Founder+%26+Chief+Architect+at+Merai+Technologies+(usemerai.com);Software+Developer+at+Tata+Nexarc;Distributed+Systems+%7C+Java+21+%7C+Spring+Boot+3;Merai+Product+Suite+%7C+Career%2C+Pharmacy%2C+Shaadi%2C+Connect;Andhra+Pradesh%2C+India+%F0%9F%87%AE%F0%9F%87%B3" alt="Typing SVG" />
 
   <br/><br/>
 
@@ -87,6 +87,9 @@ As **Founder & Chief Architect** at **Merai Technologies**, I lead the developme
 | **[Merai Shopping](https://shopping.usemerai.com)** | **E-Commerce Simulation** | High-speed client-side cart calculation, inventory pipeline, and frictionless multi-category checkout UX. |
 | **[Merai Calculator](https://calculator.usemerai.com)** | **Online Utilities Suite** | Zero-latency browser-based financial and mathematical calculation engines with mobile-optimized keypad. |
 | **[Merai Play Games](https://play.usemerai.com)** | **Interactive Gaming Hub** | Lightweight canvas-rendered browser games featuring low-latency 2D physics and multi-device controls. |
+| **[Merai 2FA](https://2fa.usemerai.com)** | **Security & Authentication** | Client-side TOTP two-factor authentication generator for secure, instant verification codes. |
+| **[Merai Keyboard](https://keyboard.usemerai.com)** | **AI Productivity Tool** | Smart typing and virtual keyboard experience with streamlined input and assistance. |
+| **[Merai Assistant](https://assistant.usemerai.com)** | **AI Assistant** | Intelligent conversational assistant for quick answers, drafting, and daily workflows. |
 
 </div>
 
